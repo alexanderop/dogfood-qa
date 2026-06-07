@@ -1,0 +1,5 @@
+ 150 [33m[warning][0m The requested language options are not supported.
+  15 [31m[error][0m Failed to load resource: the server responded with a status of 429 ()
+   9 [33m[warning][0m [Elastic APM] Dropped payload due to filtering!
+   5 [33m[warning][0m [Elastic APM] Failed sending events! AbortError: signal is aborted without reason
+   2 [31m[error][0m Failed to load resource: the server responded with a status of 404 ()
